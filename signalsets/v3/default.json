@@ -285,8 +285,9 @@
   ]},
 { "hdr": "743", "dbg": true, "cmd": {"22": "0207"}, "freq": 30,
   "signals": [
-    {"id": "RENAULT_ODO_KM", "path": "Trips", "fmt": { "len": 24, "max": 16777215, "unit": "kilometers" }, "name": "Odometer"},
-    {"id": "RENAULT_ODO_V2", "path": "Trips", "fmt": { "len": 24, "max": 16777215, "unit": "kilometers" }, "name": "Odometer", "suggestedMetric": "odometer"}
+    {"id": "RENAULT_ODO_KM",       "path": "Trips", "fmt": { "len": 24, "max": 16777215, "unit": "kilometers" }, "name": "Odometer"},
+    {"id": "RENAULT_ODO_V2",       "path": "Trips", "fmt": { "len": 24, "max": 16777215, "unit": "kilometers" }, "name": "Odometer",          "suggestedMetric": "odometer"},
+    {"id": "RENAULT_743_0207_RAW", "path": "Trips", "fmt": { "len": 24, "max": 16777215, "unit": "scalar"     }, "name": "Cluster 0207, raw"}
   ]},
 { "hdr": "743", "rax": "763", "fcm1": true, "din": "C0", "dbg": true, "cmd": {"21": "10"}, "freq": 5,
   "signals": [
@@ -4679,7 +4680,8 @@
   ]},
 { "hdr": "DADA", "rax": "DA", "dbg": true, "cmd": {"22": "21CC"}, "freq": 5,
   "signals": [
-    {"id": "RENAULT_HV_A_EVC", "path": "Battery", "fmt": { "len": 16, "max": 15883.75, "min": -500, "div": 4, "add": -500, "unit": "amps" }, "name": "High voltage battery current, vehicle controller"}
+    {"id": "RENAULT_HV_A_EVC",       "path": "Battery", "fmt": { "len": 16, "max": 15883.75, "min": -500,              "div": 4, "add": -500, "unit": "amps" }, "name": "High voltage battery current, vehicle controller"},
+    {"id": "RENAULT_DC_BAT_CURRENT", "path": "Battery", "fmt": { "len": 16, "max": 500,      "min": -15883, "mul": -1, "div": 4, "add": 500,  "unit": "amps" }, "name": "DC battery current"}
   ]},
 { "hdr": "DADA", "rax": "DA", "dbg": true, "cmd": {"22": "21CD"}, "freq": 1,
   "signals": [
@@ -5142,8 +5144,9 @@
   ]},
 { "hdr": "DADA", "rax": "DAF1DA", "fcm1": true, "dbg": true, "cmd": {"22": "20FE"}, "freq": 1,
   "signals": [
-    {"id": "RENAULT_DC_BAT_CURRENT", "path": "Battery", "fmt": { "len": 16, "max": 500,    "min": -15883, "mul": -1, "div": 4,  "add": 500, "unit": "amps"  }, "name": "Battery current, DC"},
-    {"id": "RENAULT_HV_V_EVC",       "path": "Battery", "fmt": { "len": 16, "max": 6553.5,                           "div": 10,             "unit": "volts" }, "name": "High voltage battery voltage, vehicle controller"}
+    {"id": "RENAULT_DC_BAT_CURRENT_V2", "path": "Battery", "fmt": { "len": 16, "max": 500,    "min": -15883, "mul": -1, "div": 4,  "add": 500, "unit": "amps"  }, "name": "Battery current, DC"},
+    {"id": "RENAULT_DC_BAT_V",          "path": "Battery", "fmt": { "len": 16, "max": 6553,                             "div": 10,             "unit": "volts" }, "name": "DC battery voltage"},
+    {"id": "RENAULT_HV_V_EVC",          "path": "Battery", "fmt": { "len": 16, "max": 6553.5,                           "div": 10,             "unit": "volts" }, "name": "High voltage battery voltage, vehicle controller"}
   ]},
 { "hdr": "DADB", "rax": "DAF1DA", "fcm1": true, "dbg": true, "cmd": {"22": "9002"}, "freq": 1,
   "signals": [
