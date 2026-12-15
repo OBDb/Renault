@@ -4163,6 +4163,10 @@
   "signals": [
     {"id": "RENAULT_FAULT_FINDING_VERSION_7E1_2", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Fault finding version"}
   ]},
+{ "hdr": "7E4", "rax": "7EC", "dbg": true, "cmd": {"22": "2001"}, "freq": 5,
+  "signals": [
+    {"id": "RENAULT_RAW_7E4_2001", "path": "Battery", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Raw first byte of 7E4 22 2001", "description": "Captured to learn this reply's layout. Candidate: high voltage battery temperature."}
+  ]},
 { "hdr": "7E4", "rax": "7EC", "din": "C0", "dbg": true, "cmd": {"22": "2003"}, "freq": 0.25,
   "signals": [
     {"id": "RENAULT_VSS_7E4", "path": "Movement", "fmt": { "len": 16, "max": 655, "div": 100, "unit": "kilometersPerHour" }, "name": "Vehicle speed", "suggestedMetric": "speed"}
@@ -4199,9 +4203,21 @@
   "signals": [
     {"id": "RENAULT_HV_A_PEB", "path": "Battery", "fmt": { "len": 16, "max": 8191.75, "min": -8192, "div": 4, "add": -8192, "unit": "amps" }, "name": "High voltage battery current, power electronics"}
   ]},
+{ "hdr": "7E4", "rax": "7EC", "dbg": true, "cmd": {"22": "3206"}, "freq": 3600,
+  "signals": [
+    {"id": "RENAULT_RAW_7E4_3206", "path": "Battery", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Raw first byte of 7E4 22 3206", "description": "Captured to learn this reply's layout. Candidate: high voltage battery state of health."}
+  ]},
+{ "hdr": "7E4", "rax": "7EC", "dbg": true, "cmd": {"22": "339D"}, "freq": 5,
+  "signals": [
+    {"id": "RENAULT_RAW_7E4_339D", "path": "Battery", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Raw first byte of 7E4 22 339D", "description": "Captured to learn this reply's layout. Candidate: charging plug connected."}
+  ]},
 { "hdr": "7E4", "rax": "7EC", "dbg": true, "cmd": {"22": "33F6"}, "freq": 10,
   "signals": [
     {"id": "RENAULT_INV_T_PEB", "path": "Drivetrain", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Inverter temperature, power electronics"}
+  ]},
+{ "hdr": "7E4", "rax": "7EC", "dbg": true, "cmd": {"22": "3451"}, "freq": 30,
+  "signals": [
+    {"id": "RENAULT_RAW_7E4_3451", "path": "Battery", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Raw first byte of 7E4 22 3451", "description": "Captured to learn this reply's layout. Candidate: driving range."}
   ]},
 { "hdr": "DA15", "rax": "15", "dbg": true, "cmd": {"22": "2006"}, "freq": 30,
   "signals": [
