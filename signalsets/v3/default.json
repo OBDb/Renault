@@ -55,8 +55,8 @@
   ]},
 { "hdr": "740", "rax": "760", "fcm1": true, "dbg": true, "cmd": {"22": "4B06"}, "freq": 1,
   "signals": [
-    {"id": "RENAULT_ODO",              "path": "Trips",  "fmt": { "len": 32, "max": 42949672.950000003, "div": 100, "unit": "kilometers" }, "name": "Odometer",                  "suggestedMetric": "odometer"},
-    {"id": "RENAULT_COMPUTER_CURRENT", "path": "Engine", "fmt": { "len": 32, "max": 4294967295,                     "unit": "kilometers" }, "name": "Computer, current mileage"}
+    {"id": "RENAULT_ODO",              "path": "Trips",  "fmt": { "len": 32, "max": 42949672.95, "div": 100, "unit": "kilometers" }, "name": "Odometer",                  "suggestedMetric": "odometer"},
+    {"id": "RENAULT_COMPUTER_CURRENT", "path": "Engine", "fmt": { "len": 32, "max": 4294967295,              "unit": "kilometers" }, "name": "Computer, current mileage"}
   ]},
 { "hdr": "740", "rax": "760", "fcm1": true, "dbg": true, "cmd": {"22": "4B07"}, "freq": 1,
   "signals": [
@@ -5354,7 +5354,7 @@
   ]},
 { "hdr": "DADA", "rax": "DAF1DA", "fcm1": true, "dbg": true, "cmd": {"22": "01DE"}, "freq": 5,
   "signals": [
-    {"id": "RENAULT_MOTOR_TRQ_MAX", "path": "Drivetrain", "fmt": { "len": 16, "max": 1023.96875, "min": -1024, "div": 32, "add": -1024, "unit": "newtonMeters" }, "name": "Motor torque limit"}
+    {"id": "RENAULT_MOTOR_TRQ_MAX", "path": "Drivetrain", "fmt": { "len": 16, "max": 1023.9688, "min": -1024, "div": 32, "add": -1024, "unit": "newtonMeters" }, "name": "Motor torque limit"}
   ]},
 { "hdr": "DADA", "rax": "DAF1DA", "fcm1": true, "dbg": true, "cmd": {"22": "01E8"}, "freq": 5,
   "signals": [
@@ -6414,16 +6414,16 @@
   ]},
 { "hdr": "DADB", "rax": "DAF1DB", "fcm1": true, "dbg": true, "cmd": {"22": "9245"}, "freq": 1,
   "signals": [
-    {"id": "RENAULT_CUM_ENERGY", "path": "Engine",  "fmt": { "len": 32, "max": 2147483,            "min": -2147483, "div": 1000, "sign": true, "unit": "kilowattHours" }, "name": "Cumulative energy when discharging"},
-    {"id": "RENAULT_E_DISCHG",   "path": "Battery", "fmt": { "len": 32, "max": 4294967.2949999999,                  "div": 1000,               "unit": "kilowattHours" }, "name": "Energy discharged, total"}
+    {"id": "RENAULT_CUM_ENERGY", "path": "Engine",  "fmt": { "len": 32, "max": 2147483,     "min": -2147483, "div": 1000, "sign": true, "unit": "kilowattHours" }, "name": "Cumulative energy when discharging"},
+    {"id": "RENAULT_E_DISCHG",   "path": "Battery", "fmt": { "len": 32, "max": 4294967.295,                  "div": 1000,               "unit": "kilowattHours" }, "name": "Energy discharged, total"}
   ]},
 { "hdr": "DADB", "rax": "DAF1DB", "fcm1": true, "dbg": true, "cmd": {"22": "924F"}, "freq": 3600,
   "signals": [
-    {"id": "RENAULT_HVBAT_BAL_AH", "path": "Battery", "fmt": { "len": 32, "max": 2097151.999023, "min": -2097152, "div": 1024, "add": -2097152, "unit": "ampereHours" }, "name": "Balancing charge, total", "description": "Not checked against another reading."}
+    {"id": "RENAULT_HVBAT_BAL_AH", "path": "Battery", "fmt": { "len": 32, "max": 2097151.9991, "min": -2097152, "div": 1024, "add": -2097152, "unit": "ampereHours" }, "name": "Balancing charge, total", "description": "Not checked against another reading."}
   ]},
 { "hdr": "DADB", "rax": "DAF1DB", "fcm1": true, "dbg": true, "cmd": {"22": "9250"}, "freq": 3600,
   "signals": [
-    {"id": "RENAULT_HVBAT_BAL_H", "path": "Battery", "fmt": { "len": 32, "max": 2097151.999023, "min": -2097152, "div": 1024, "add": -2097152, "unit": "hours" }, "name": "Balancing time, total", "description": "Not checked against another reading."}
+    {"id": "RENAULT_HVBAT_BAL_H", "path": "Battery", "fmt": { "len": 32, "max": 2097151.9991, "min": -2097152, "div": 1024, "add": -2097152, "unit": "hours" }, "name": "Balancing time, total", "description": "Not checked against another reading."}
   ]},
 { "hdr": "DADB", "rax": "DAF1DB", "fcm1": true, "dbg": true, "cmd": {"22": "9256"}, "freq": 1,
   "signals": [
@@ -6669,11 +6669,11 @@
   ]},
 { "hdr": "DADB", "rax": "DB", "dbg": true, "cmd": {"22": "9243"}, "freq": 60,
   "signals": [
-    {"id": "RENAULT_E_CHG", "path": "Battery", "fmt": { "len": 32, "max": 4294967.2949999999, "div": 1000, "unit": "kilowattHours" }, "name": "Energy charged, total"}
+    {"id": "RENAULT_E_CHG", "path": "Battery", "fmt": { "len": 32, "max": 4294967.295, "div": 1000, "unit": "kilowattHours" }, "name": "Energy charged, total"}
   ]},
 { "hdr": "DADB", "rax": "DB", "dbg": true, "cmd": {"22": "9247"}, "freq": 60,
   "signals": [
-    {"id": "RENAULT_E_REGEN", "path": "Battery", "fmt": { "len": 32, "max": 4294967.2949999999, "div": 1000, "unit": "kilowattHours" }, "name": "Energy regenerated, total"}
+    {"id": "RENAULT_E_REGEN", "path": "Battery", "fmt": { "len": 32, "max": 4294967.295, "div": 1000, "unit": "kilowattHours" }, "name": "Energy regenerated, total"}
   ]},
 { "hdr": "DADB", "rax": "DB", "dbg": true, "cmd": {"22": "925D"}, "freq": 2,
   "signals": [
